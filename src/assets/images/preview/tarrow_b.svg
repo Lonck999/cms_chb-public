@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+  <g id="组_1268" data-name="组 1268" transform="translate(-749 -536)">
+    <rect id="矩形_1036" data-name="矩形 1036" width="16" height="16" transform="translate(749 536)" fill="none"/>
+    <g id="组_1267" data-name="组 1267" transform="translate(1 0.449)">
+      <g id="right-arrow" transform="translate(763 543.55) rotate(90)">
+        <g id="组_51" data-name="组 51" transform="translate(0)">
+          <path id="路径_114" data-name="路径 114" d="M7.783,6.454,1.723.224a.732.732,0,0,0-1.054,0L.223.682a.782.782,0,0,0,0,1.083L5.312,7,.218,12.235a.783.783,0,0,0,0,1.083l.446.459a.732.732,0,0,0,1.054,0L7.783,7.541a.788.788,0,0,0,0-1.087Z" fill="#f90"/>
+        </g>
+      </g>
+      <g id="right-arrow-2" data-name="right-arrow" transform="translate(763 535.55) rotate(90)">
+        <g id="组_51-2" data-name="组 51" transform="translate(0)">
+          <path id="路径_114-2" data-name="路径 114" d="M7.783,6.454,1.723.224a.732.732,0,0,0-1.054,0L.223.682a.782.782,0,0,0,0,1.083L5.312,7,.218,12.235a.783.783,0,0,0,0,1.083l.446.459a.732.732,0,0,0,1.054,0L7.783,7.541a.788.788,0,0,0,0-1.087Z" fill="#f90"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

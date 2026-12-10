@@ -1,0 +1,7 @@
+@use "@/assets/style/parameter.scss" as *;
+
+.sub_bullet_icon_wrapper {
+  position: absolute;
+  inset: 0.75rem 0.75rem auto auto;
+  display: flex;
+}

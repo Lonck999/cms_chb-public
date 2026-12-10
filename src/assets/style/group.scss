@@ -1,0 +1,417 @@
+@use "@/assets/style/parameter.scss" as *;
+
+.permissionsBox {
+  li {
+    margin: 0 0 8px 0;
+
+    & > .RCBox {
+      & > .box {
+        background: rgba($blue, 0.075);
+        border-radius: 8px;
+        padding: 16px;
+        margin: 0 0 8px 0;
+      }
+      .switchBox {
+        margin-left: 44px;
+
+        &.bl {
+          position: relative;
+
+          &::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: -18px;
+            height: 100%;
+            border-left: 2px dashed var(--mainColorGrayDDDToDeepLight);
+          }
+        }
+      }
+    }
+  }
+
+  .RCBox {
+    .box {
+      // min-height: 40px !important;
+      label {
+        &:has(input:checked) {
+          b {
+            border-color: var(--sideFunctionText) !important;
+          }
+        }
+
+        b {
+          &:before {
+            background: var(--sideFunctionText) !important;
+          }
+        }
+      }
+    }
+  }
+
+  .nextBox {
+    display: grid;
+    grid-template-rows: 0fr;
+    // min-height: 0;
+    overflow: hidden;
+    transition: grid-template-rows 0.5s ease;
+
+    &.open {
+      grid-template-rows: 1fr;
+      > .nextStage {
+        opacity: 1;
+        transition: opacity 0.2s ease;
+      }
+    }
+
+    > .nextStage {
+      min-height: 0;
+      opacity: 0;
+      transition: opacity 0.45s ease;
+    }
+  }
+
+  .nextStage {
+    // margin: 8px 0 0 26px;
+    margin: 0 0 0 26px;
+    padding: 0 0 8px 16px;
+
+    .box {
+      position: relative;
+      justify-content: space-between;
+
+      &:before {
+        content: "";
+        position: absolute;
+        top: 6px;
+        left: -28px;
+        width: 1rem;
+        height: 1.25rem;
+        border-left: 2px dashed var(--mainColorGrayDDDToDeepLight);
+        border-bottom: 2px dashed var(--mainColorGrayDDDToDeepLight);
+      }
+
+      .toggle {
+        position: relative;
+        width: 3rem;
+        height: 3rem;
+        // margin-right: 1rem;
+        cursor: pointer;
+
+        &::before,
+        &::after {
+          content: "";
+          position: absolute;
+          display: flex;
+          width: 1rem;
+          height: 1px;
+          background-color: var(--mainColorLightToLight);
+        }
+
+        &::before {
+          top: 50%;
+          left: 50%;
+          transform: translate(-50%, -50%);
+        }
+
+        &::after {
+          top: 50%;
+          left: 50%;
+          transform: rotate(90deg) translate(-50%, 0);
+          transform-origin: left;
+          transition: transform 0.1s ease;
+        }
+
+        &.open {
+          &::after {
+            transform: translate(-50%, -50%);
+          }
+        }
+      }
+    }
+
+    .switchBox {
+      > label {
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+
+        > b {
+          &::before {
+            margin: unset;
+          }
+        }
+      }
+    }
+  }
+
+  .switchBox {
+    @include flex($jc: flex-start);
+    padding: 16px;
+    background: var(--bgGray);
+    border-radius: 8px;
+    label {
+      position: relative;
+      width: 33.33333%;
+
+      &:has(input:checked) {
+        b {
+          &:before {
+            background: var(--sideFunctionText);
+          }
+          &:after {
+            left: 17px;
+          }
+        }
+      }
+
+      input {
+        position: absolute;
+        opacity: 0;
+      }
+      b {
+        position: relative;
+        @include flex($jc: flex-start);
+        cursor: pointer;
+        &:before,
+        &::after {
+          content: "";
+          width: 36px;
+          height: 22px;
+          border-radius: 32px;
+          display: inline-block;
+          background: #bbb;
+          margin: 0 8px 0 0;
+          transition: $trBg;
+        }
+
+        &:after {
+          width: 16px;
+          height: 16px;
+          background: #fff;
+          position: absolute;
+          left: 3px;
+          top: 50%;
+          transform: translateY(-50%);
+          transition: left 0.15s ease-out, $trBs;
+        }
+
+        &:hover {
+          &:after {
+            box-shadow: 0 0 0 8px rgba(#000, 0.1);
+          }
+        }
+
+        &:active {
+          &:after {
+            box-shadow: 0 0 0 6px rgba(#000, 0.03);
+          }
+        }
+      }
+    }
+  }
+
+  .second {
+    margin: 0 0 0 26px;
+    padding: 0 0 8px 16px;
+    border-left: 2px dashed var(--mainColorGrayDDDToDeepLight);
+
+    &.scroll {
+      height: 50vh;
+      padding-right: 0.5rem;
+      overflow-y: auto;
+
+      @include rwd767 {
+        height: auto;
+        padding-right: unset;
+        overflow: unset;
+      }
+    }
+  }
+}
+
+.lv1Box {
+  & > .box {
+    background: rgba($blue, 0.075);
+    border-radius: 8px;
+    padding: 16px;
+    margin: 0 0 8px 0;
+  }
+  .switchBox {
+    margin-left: 44px;
+
+    &.bl {
+      position: relative;
+
+      &::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: -18px;
+        height: 100%;
+        border-left: 2px dashed var(--mainColorGrayDDDToDeepLight);
+      }
+    }
+  }
+}
+
+.lightBox {
+  .mainBox {
+    height: 60vh;
+    min-height: min(600px, 80vh);
+  }
+}
+
+.userWrapper {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem 0;
+  width: 100%;
+  padding: 1.25rem 0.5rem 1.25rem 0.75rem;
+  background-color: rgba(#eee, 0.3);
+
+  overflow-y: auto;
+  overflow-x: hidden;
+
+  // border-top: 1px solid $grayEEE;
+  // border-bottom: 1px solid $grayEEE;
+
+  &::-webkit-scrollbar {
+    width: 12px;
+    height: 12px;
+    width: 0.5rem;
+    height: 0.5rem;
+  }
+
+  &::-webkit-scrollbar-thumb {
+    width: 0.5rem;
+    border-radius: 0.5rem;
+    background-color: rgba($dark, 0.15);
+  }
+
+  &::-webkit-scrollbar-track {
+    background-color: rgba($dark, 0.2);
+    border-radius: 1rem;
+    border-radius: 0.5rem;
+  }
+}
+
+.userInput {
+  width: 70%;
+
+  @include rwd1023 {
+    width: 100%;
+  }
+}
+
+.userBox {
+  // @include flex;
+  display: flex;
+  flex-direction: column;
+  gap: 8px 0;
+  // padding: 16px 0 0 0;
+  li {
+    width: 100%;
+    @include flex($fw: nowrap);
+
+    &.jcfs {
+      justify-content: flex-start;
+    }
+
+    div {
+      @include flex($jc: flex-start);
+      gap: 0 16px;
+      padding: 16px;
+      width: 100%;
+      background-color: #fff;
+      border: 1px dashed var(--mainColorGrayDDDToDeepLight);
+      border-radius: 8px;
+
+      p {
+        &.now {
+          width: 100%;
+          padding: 0 0 6px 0;
+          color: var(--mainColorLightToLight);
+          font-size: $f13;
+        }
+      }
+    }
+
+    a {
+      height: 52px;
+      width: 52px;
+      flex-shrink: 0;
+      @include flex;
+
+      svg {
+        width: 18px;
+        height: 18px;
+        fill: rgba($green, 0.6);
+        transition: fill 0.2s ease-out;
+      }
+
+      &:hover {
+        svg {
+          fill: rgba($green, 0.4);
+        }
+      }
+    }
+  }
+
+  &.in {
+    padding: 0;
+
+    &.wrapper {
+      height: 325px;
+      padding: 1rem;
+      border: 1px dashed $grayDDD;
+      border-radius: 0.5rem;
+      overflow-y: auto;
+      overflow-x: hidden;
+
+      @include rwd767 {
+        height: auto;
+        max-height: 325px;
+      }
+    }
+
+    li {
+      a {
+        svg {
+          fill: rgba($red, 0.6);
+        }
+        &:hover {
+          svg {
+            fill: rgba($red, 0.4);
+          }
+        }
+      }
+      div {
+        background: rgba($green, 0.1);
+
+        border: none;
+      }
+    }
+  }
+}
+
+.mb-1d5rem {
+  margin-bottom: 1.5rem !important;
+}
+
+.mob_pt_int {
+  padding-top: 2rem !important;
+
+  @include rwd767 {
+    padding-top: 0 !important;
+    margin-bottom: 0 !important;
+  }
+}
+
+.mob_mb_int {
+  @include rwd767 {
+    margin-bottom: 0 !important;
+  }
+}

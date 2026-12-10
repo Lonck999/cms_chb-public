@@ -1,0 +1,153 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@100;300;400;500;700&display=swap");
+
+$f_number: "Bahnschrift Condensed";
+$f_thin: 100;
+$f_light: 300;
+$f_regular: 400;
+$f_medium: 500;
+$f_bold: 700;
+$f_black: 900;
+
+// color
+$white: #fff;
+$gray_100: #f6f6f6;
+$gray_200: #ebebeb;
+$gray_300: #e8e8e8;
+$gray_400: #e2e2e2;
+$gray_500: #9c9c9c;
+$gray_600: #707070;
+$gray_700: #656565;
+// $gray_800: #;
+$gray_900: #1a1a1a;
+
+$black: #000;
+$black_02: rgba(#000, 0.2);
+$black_03: rgba(#000, 0.3);
+$black_05: rgba(#000, 0.5);
+$black_08: rgba(#000, 0.8);
+
+// main
+$purple_100: #6b67b5;
+$purple_200: #6662b2;
+$purple_300: #615dae;
+$purple_400: #5955aa;
+$purple_500: #51408d;
+$purple_600: #3d3989;
+$purple_700: #203487;
+// $purple_800: #;
+// $purple_900: #;
+
+$purple_pink_400: #805698;
+
+// blue
+$blue_100: #5264af;
+// $blue_200: #;
+// $blue_300: #;
+// $blue_400: #;
+// $blue_500: #;
+// $blue_600: #;
+$blue_700: #203487;
+$blue_800: #133185;
+// $blue_900: #;
+
+// rwd
+
+$w_xs: 375px;
+$w_s: 512px;
+$w_m: 768px;
+$w_l: 992px;
+$w_xl: 1024px;
+$w_xxl: 1200px;
+$w_xxxl: 1440px;
+$w_max: 1900px;
+
+@mixin rwd_desktop {
+  @media screen and (min-width: 900px) {
+    @content;
+  }
+}
+
+@mixin rwd_max {
+  @media screen and (min-width: $w_max) {
+    @content;
+  }
+}
+
+@mixin rwd_375up {
+  @media screen and (min-width: $w_xs) {
+    @content;
+  }
+}
+
+@mixin rwd_512up {
+  @media screen and (min-width: $w_s) {
+    @content;
+  }
+}
+
+@mixin rwd_768up {
+  @media screen and (min-width: $w_m) {
+    @content;
+  }
+}
+
+@mixin rwd_992up {
+  @media screen and (min-width: $w_l) {
+    @content;
+  }
+}
+
+@mixin rwd_1024up {
+  @media screen and (min-width: $w_xl) {
+    @content;
+  }
+}
+
+@mixin rwd_1200up {
+  @media screen and (min-width: $w_xxl) {
+    @content;
+  }
+}
+
+@mixin rwd_1440up {
+  @media screen and (min-width: $w_xxxl) {
+    @content;
+  }
+}
+
+// standard setting
+$border_400: 1px solid $gray_400;
+$bg_purple_gradient: linear-gradient(180deg, $purple_200, $purple_600);
+
+// title size
+:where(h1) {
+}
+:where(h2) {
+  // mob 48px / 14px
+  font-size: 3.5rem;
+}
+
+:where(h3) {
+  // mob 32px / 14px
+  font-size: 2.25rem;
+}
+
+:where(h4) {
+  // mob 20px / 14px
+  font-size: 1.5rem;
+}
+
+:where(h5) {
+  // mob 18px / 14px
+  font-size: 1.275rem;
+}
+
+:where(h6) {
+  // mob 16px / 14px
+  font-size: 1.15rem;
+}
+
+// utilities
+.flex {
+  display: flex;
+}

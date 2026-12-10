@@ -1,0 +1,7 @@
+{
+  "url": "http://api.example.com/CmsApi/api",
+  "imgUrl": "http://api.example.com/CmsApi/api/Common/ImageUpload",
+  "loginType": "SSO",
+  "frontUrl": "https://api.example.com/",
+  "backUrl": "127.0.0.1:5173"
+}

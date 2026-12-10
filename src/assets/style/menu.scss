@@ -1,0 +1,303 @@
+// @import "./parameter.scss";
+
+// .Menu {
+//   width: 280px;
+//   border-right: 1px dotted #ddd;
+//   padding: 24px 20px 48px 20px;
+//   height: 100vh;
+//   position: fixed;
+//   left: 0;
+//   top: 0;
+//   transition: left 0.2s ease-out;
+//   z-index: 4;
+//   background: var(--bg);
+//   overflow: auto;
+
+//   &::-webkit-scrollbar {
+//     width: 8px;
+//     height: 8px;
+//   }
+
+//   &::-webkit-scrollbar-thumb {
+//     width: 8px;
+//     border-radius: 8px;
+//     background-color: rgba($dark,0.15);    
+//   }
+
+//   &::-webkit-scrollbar-track {
+//     background-color: rgba($dark, 0.2);
+//     border-radius: 0.75rem;
+//   }
+
+//   @include rwd1199 {
+//     left: -280px;
+//     background: var(--bg);
+//     border: 0;
+//   }
+
+//   &.focus {
+//     @include rwd1199 {
+//       left: 0;
+//     }
+//   }
+
+//   .first {
+//     @include flex($jc: space-between);
+//     margin: 0 0 12px 0;
+//     h1 {
+//       width: 48px;
+//     }
+//     .mood {
+//       .dn {
+//         @include flex;
+//         b {
+//           width: 2px;
+//           height: 20px;
+//           background: #eee;
+//           margin: 0 10px;
+//           display: inline-block;
+//         }
+
+//         span {
+//           width: 16px;
+//           height: 16px;
+//           background: #fff;
+//           border-radius: 50%;
+//           border: 2px solid $dark;
+
+//           &.moon {
+//             background: $dark;
+//             box-shadow: none;
+//             opacity: 0.75;
+//             transform: scale(0.75);
+//           }
+
+//           // &.moon {
+//           //   width: 22px;
+//           //   opacity: 0.5;
+//           // }
+//         }
+
+//         &.night {
+//           span {
+//             transform: scale(0.75);
+//             opacity: 0.75;
+//             &.moon {
+//               opacity: 1;
+//               transform: scale(1);
+//               border: 2px solid #fff;
+//             }
+//           }
+//           // img {
+//           //   opacity: 0.5;
+//           //   &.moon {
+//           //     opacity: 1;
+//           //   }
+//           // }
+//         }
+//       }
+//     }
+//   }
+
+//   .useInfo {
+//     margin: 0 0 32px 0;
+//     .card {
+//       border-radius: 16px;
+//       background: rgba(#919eab, 0.12);
+//       padding: 16px 24px;
+//       p {
+//         &:not(:first-child) {
+//           font-size: $f15;
+//           margin: 6px 0 0 0;
+//           color: var(--mainColorLightToLight);
+//         }
+//       }
+//     }
+
+//     > p {
+//       font-size: $f13;
+//       margin: 6px 0 0 0;
+//       padding-left: 24px;
+//       color: var(--mainColorLightToLight);
+//     }
+//   }
+
+//   .menuUl {
+//     a {
+//       padding: 16px 12px;
+//       border-radius: 8px;
+//       @include flex($jc: flex-start,$fw: no-wrap);
+
+//       &:hover {
+//         background: rgba(#919eab, 0.14);
+//       }
+
+//       &:before {
+//         content: "";
+//         width: 20px;
+//         height: 20px;
+//         display: inline-block;
+//         margin: 0 16px 0 0;
+//       }
+//     }
+
+//     > li {
+//       margin: 0 0 8px 0;
+
+//       > a {
+//         &.now {
+//           background: var(--mainFunction);
+//           color: var(--mainFunctionText);
+
+//           &.permissions {
+//             &:before {
+//               background: url(@/assets/images/icon/permissions_n.svg) no-repeat
+//                 center;
+//               background-size: 20px;
+//             }
+//           }
+//           &.photo {
+//             &:before {
+//               background: url(@/assets/images/icon/photo_n.svg) no-repeat center;
+//               background-size: 20px;
+//             }
+//           }
+//           &.news {
+//             &:before {
+//               background: url(@/assets/images/icon/news_n.svg) no-repeat center;
+//               background-size: 20px;
+//             }
+//           }
+//           &.box {
+//             &:before {
+//               background: url(@/assets/images/icon/box_n.svg) no-repeat center;
+//               background-size: 20px;
+//             }
+//           }
+//           &.folders {
+//             &:before {
+//               background: url(@/assets/images/icon/folders_n.svg) no-repeat
+//                 center;
+//               background-size: 20px;
+//             }
+//           }
+//           &.architecture {
+//             &:before {
+//               background: url(@/assets/images/icon/architecture_n.svg) no-repeat
+//                 center;
+//               background-size: 20px;
+//             }
+//           }
+//           &.seo {
+//             &:before {
+//               background: url(@/assets/images/icon/seo_n.svg) no-repeat
+//                 center;
+//               background-size: 20px;
+//             }
+//           }
+//           &.review {
+//             &:before {
+//               background: url(@/assets/images/icon/review_n.svg) no-repeat
+//                 center;
+//               background-size: 20px;
+//             }
+//           }
+//         }
+
+//         &.arrow {
+//           position: relative;
+//           &:after {
+//             position: absolute;
+//             right: 8px;
+//             content: "";
+//             width: 16px;
+//             height: 16px;
+//             background: url(@/assets/images/icon/right-arrow.svg) center
+//               no-repeat;
+//             background-size: 6px;
+//             transition: transform 0.2s ease-out;
+//           }
+
+//           &.focus {
+//             &:after {
+//               transform: rotate(90deg);
+//             }
+//           }
+//         }
+
+//         &.permissions {
+//           &:before {
+//             background: url(@/assets/images/icon/permissions.svg) no-repeat
+//               center;
+//             background-size: 20px;
+//           }
+//         }
+//         &.photo {
+//           &:before {
+//             background: url(@/assets/images/icon/photo.svg) no-repeat center;
+//             background-size: 20px;
+//           }
+//         }
+//         &.news {
+//           &:before {
+//             background: url(@/assets/images/icon/news.svg) no-repeat center;
+//             background-size: 20px;
+//           }
+//         }
+//         &.box {
+//           &:before {
+//             background: url(@/assets/images/icon/box.svg) no-repeat center;
+//             background-size: 20px;
+//           }
+//         }
+//         &.folders {
+//           &:before {
+//             background: url(@/assets/images/icon/folders.svg) no-repeat center;
+//             background-size: 20px;
+//           }
+//         }
+//         &.architecture {
+//           &:before {
+//             background: url(@/assets/images/icon/architecture.svg) no-repeat
+//               center;
+//             background-size: 20px;
+//           }
+//         }
+//         &.seo {
+//           &:before {
+//             background: url(@/assets/images/icon/seo.svg) no-repeat
+//               center;
+//             background-size: 20px;
+//           }
+//         }
+//         &.review {
+//           &:before {
+//             background: url(@/assets/images/icon/review.svg) no-repeat
+//               center;
+//             background-size: 20px;
+//           }
+//         }
+//       }
+//     }
+
+//     ul {
+//       margin: 4px 0 0 0;
+//       li {
+//         a {
+//           color: var(--mainColorLightToLight);
+//           font-size: $f14;
+//           padding: 12px;
+
+//           &:before {
+//             width: 4px;
+//             height: 4px;
+//             border-radius: 50%;
+//             background: #ccc;
+//             opacity: 1;
+//             margin: 0 24px 0 8px;
+//           }
+//         }
+//       }
+//     }
+//   }
+// }

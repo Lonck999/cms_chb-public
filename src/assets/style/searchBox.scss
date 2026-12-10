@@ -1,0 +1,75 @@
+@import "@/assets/style/parameter.scss";
+
+.searchBox {
+  padding: 0 0 16px 0;
+  @include flex($jc: space-between, $ai: flex-end);
+
+  &.hasRemind {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  > * {
+    @include rwd767 {
+      width: 100% !important;
+    }
+  }
+
+  .condition {
+    @include flex($jc: flex-start, $ai: flex-end);
+
+    gap: 8px;
+    > * {
+      @include rwd767 {
+        width: 100% !important;
+      }
+    }
+  }
+
+  .sort {
+    @include rwd767 {
+      padding: 16px 0 0 0;
+      width: auto !important;
+      margin-left: auto;
+    }
+  }
+
+  .sTitle {
+    padding: 0 0 6px 0;
+    display: block;
+    color: var(--mainColorLight);
+    font-size: $f14;
+  }
+
+  .textType {
+    width: 200px;
+
+    input {
+      height: 45px;
+    }
+  }
+
+  .selectBox {
+    select {
+      height: 45px;
+    }
+  }
+
+  .search {
+    width: 45px;
+    height: 45px;
+    border-radius: 8px;
+
+    @include rwd767 {
+      width: 100%;
+    }
+
+    &:hover {
+    }
+
+    svg {
+      width: 16px;
+      height: 16px;
+    }
+  }
+}

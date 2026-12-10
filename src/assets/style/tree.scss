@@ -1,0 +1,265 @@
+@use "@/assets/style/parameter.scss" as *;
+
+// .Card {
+//   overflow-x: auto;
+// }
+
+.chartOrgchartContainer {
+  width: 100%;
+  border: none;
+  overflow: auto;
+  padding: 72px 16px;
+  border-radius: 16px;
+  background: var(--bgTree);
+  background-size: 100px;
+
+  /* width */
+  &::-webkit-scrollbar {
+    height: 5px;
+  }
+
+  /* Track */
+  &::-webkit-scrollbar-track {
+    background: #f1f1f1;
+  }
+
+  /* Handle */
+  &::-webkit-scrollbar-thumb {
+    background: #ccc;
+    border-radius: 5px;
+  }
+
+  /* Handle on hover */
+  &::-webkit-scrollbar-thumb:hover {
+    background: #bbb;
+  }
+
+  .chartOrgchart {
+    padding: 0;
+    border: none;
+
+    td {
+      padding: 0 1px;
+      border-top-width: 1px;
+    }
+
+    table {
+      margin: 0;
+
+      tbody {
+        tr {
+          &.nodes {
+            td {
+              .chartNode {
+                border: none;
+                border-radius: 0;
+                position: relative;
+                height: auto;
+                margin: 0 0.25rem;
+                cursor: pointer;
+                max-width: none;
+                border-radius: 8px;
+                box-shadow: var(--mainColorDeepOp0025ToWhiteOp0025);
+
+                .chartTitle {
+                  display: flex;
+                  justify-content: center;
+                  align-items: center;
+                  background: var(--warnLight-300);
+                  color: var(--warn);
+                  padding: 0 16px;
+                  border-radius: 0.25rem;
+                  pointer-events: none;
+                  height: 100%;
+                  min-height: 45px;
+                  border-radius: 8px;
+                  font-size: 1rem;
+                  font-weight: normal;
+                  letter-spacing: 1px;
+                  border: 1px solid var(--warnLight-600);
+
+                  position: relative;
+                  p {
+                    margin: 0 !important;
+                    display: inline;
+
+                    .editInput {
+                      position: absolute;
+                      top: 50%;
+                      left: 1rem;
+                      height: 20px;
+                      width: calc(100% - 2rem);
+                      border: none;
+                      border-radius: 0;
+                      pointer-events: all;
+                      color: #2c539e;
+                      padding: 0;
+                      transform: translateY(-50%);
+                      background: #d7e9fb;
+
+                      @include rwd1023 {
+                        height: 18px;
+                      }
+                    }
+                  }
+
+                  @include rwd1023 {
+                    font-size: $f16;
+                    padding: 0.5rem 1rem;
+                  }
+                }
+
+                .chartContent {
+                  display: none;
+                }
+
+                .tree_tool_box {
+                  width: 100%;
+                  height: 0;
+                  border-radius: 8px;
+                  box-shadow: 0px 0 6px rgba(#000, 0.1);
+                  padding: 0 1.5rem;
+                  display: flex;
+                  justify-content: center;
+                  align-items: center;
+                  gap: 0 0.75rem;
+                  overflow: hidden;
+                  transition: height 0.3s ease, padding-top 0.3s ease,
+                    padding-bottom 0.3s ease;
+                  cursor: default;
+                  background: #fff;
+
+                  &.focus {
+                    height: 54px;
+                    padding: 0.75rem 1.5rem;
+                  }
+
+                  a {
+                    display: block;
+                    width: 27px;
+                    height: 27px;
+                    transition: background 0.3s ease;
+                    border-radius: 4px;
+
+                    &.add {
+                      background: url("@/assets/images/icon/tree_add.svg")
+                        no-repeat center;
+                      background-size: 14px;
+
+                      &:hover {
+                        background: $dark
+                          url("@/assets/images/icon/tree_add_h.svg") no-repeat
+                          center;
+                        background-size: 14px;
+                      }
+                    }
+
+                    &.edit {
+                      background: url("@/assets/images/icon/tree_edit.svg")
+                        no-repeat center;
+                      background-size: 14px;
+
+                      &:hover {
+                        background: $dark
+                          url("@/assets/images/icon/tree_edit_h.svg") no-repeat
+                          center;
+                        background-size: 14px;
+                      }
+                    }
+
+                    &.delete {
+                      background: url("@/assets/images/icon/tree_delete.svg")
+                        no-repeat center;
+                      background-size: 14px;
+
+                      &:hover {
+                        background: $dark
+                          url("@/assets/images/icon/tree_delete_h.svg")
+                          no-repeat center;
+                        background-size: 14px;
+                      }
+                    }
+
+                    &.check {
+                      background: url("@/assets/images/icon/tree_check.svg")
+                        no-repeat center;
+                      background-size: 14px;
+
+                      &:hover {
+                        background: $dark
+                          url("@/assets/images/icon/tree_check_h.svg") no-repeat
+                          center;
+                        background-size: 14px;
+                      }
+                    }
+
+                    &.close {
+                      background: url("@/assets/images/icon/tree_close.svg")
+                        no-repeat center;
+                      background-size: 14px;
+
+                      &:hover {
+                        background: $dark
+                          url("@/assets/images/icon/tree_close_h.svg") no-repeat
+                          center;
+                        background-size: 14px;
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+
+          &.chartLines td {
+            .chartDownLine {
+              background: var(--mainColorGrayDDDToDeepLight);
+            }
+
+            &.chartRightLine {
+              border-color: var(--mainColorGrayDDDToDeepLight);
+            }
+
+            &.chartLeftLine {
+              border-color: var(--mainColorGrayDDDToDeepLight);
+            }
+          }
+        }
+      }
+    }
+
+    > table > tbody > tr {
+      &:nth-of-type(1),
+      &:nth-of-type(2),
+      &:nth-of-type(3) {
+        display: none;
+      }
+
+      &.nodes > td > table > tbody > tr {
+        > td > .chartNode > .chartTitle {
+          background: var(--mainFunction);
+          color: var(--mainFunctionText);
+
+          p .editInput {
+            background: #2c539e;
+          }
+        }
+
+        &.nodes > td > table > tbody > tr {
+          > td {
+            > .chartNode > .chartTitle {
+              background: var(--sideFunction);
+              color: var(--sideFunctionText);
+              border: 1px solid var(--sideFunctionDeep);
+
+              p .editInput {
+                background: #2c539e;
+                color: #fff;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

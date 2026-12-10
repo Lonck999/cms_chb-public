@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298" height="141" viewBox="0 0 298 141">
+  <defs>
+    <linearGradient id="linear-gradient" x1="0.5" x2="0.5" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#ffcf00"/>
+      <stop offset="1" stop-color="#ff904d"/>
+    </linearGradient>
+    <clipPath id="clip-path">
+      <path id="路径_379" data-name="路径 379" d="M-3299.25,3277.063l-45.75,35.563V3418h298V3277Z" transform="translate(3677 -2356)" fill="#fff" stroke="#707070" stroke-width="1"/>
+    </clipPath>
+    <clipPath id="clip-path-2">
+      <rect id="矩形_1414" data-name="矩形 1414" width="64" height="52" fill="none"/>
+    </clipPath>
+    <clipPath id="clip-path-3">
+      <rect id="矩形_1412" data-name="矩形 1412" width="74" height="64" fill="none"/>
+    </clipPath>
+    <clipPath id="clip-path-6">
+      <path id="路径_378" data-name="路径 378" d="M42.467,16.3c-13.387,0-24.24,7.477-24.24,16.7V52.327L64.424,16.3Z" fill="url(#linear-gradient)"/>
+    </clipPath>
+  </defs>
+  <g id="组_2938" data-name="组 2938" transform="translate(-332 -921)">
+    <g id="蒙版组_218" data-name="蒙版组 218" clip-path="url(#clip-path)">
+      <g id="路径_357" data-name="路径 357" transform="translate(332 921)" fill="#fff">
+        <path d="M 282 138.5 L 16 138.5 C 12.1393461227417 138.5 8.506230354309082 136.925537109375 5.769923210144043 134.0666961669922 C 3.016422986984253 131.1898803710938 1.5 127.3603820800781 1.5 123.283576965332 L 1.5 16.71642303466797 C 1.5 12.63961505889893 3.016422986984253 8.810115814208984 5.769923210144043 5.933307647705078 C 8.506230354309082 3.074461460113525 12.1393461227417 1.5 16 1.5 L 282 1.5 C 285.8606262207031 1.5 289.4937438964844 3.074461460113525 292.2300720214844 5.933307647705078 C 294.9835815429688 8.810115814208984 296.5 12.63961505889893 296.5 16.71642303466797 L 296.5 123.283576965332 C 296.5 127.3603820800781 294.9835815429688 131.1898803710938 292.2300720214844 134.0666961669922 C 289.4937438964844 136.925537109375 285.8606262207031 138.5 282 138.5 Z" stroke="none"/>
+        <path d="M 16 3 C 12.552490234375 3 9.30426025390625 4.410079956054688 6.853546142578125 6.970504760742188 C 4.3685302734375 9.566757202148438 3 13.02791595458984 3 16.71641540527344 L 3 123.2835845947266 C 3 126.9720840454102 4.3685302734375 130.4332580566406 6.853546142578125 133.0294952392578 C 9.30426025390625 135.5899200439453 12.552490234375 137 16 137 L 282 137 C 285.447509765625 137 288.6957397460938 135.5899200439453 291.1464538574219 133.0294952392578 C 293.6314697265625 130.4332580566406 295 126.9720840454102 295 123.2835845947266 L 295 16.71641540527344 C 295 13.02791595458984 293.6314697265625 9.566757202148438 291.1464538574219 6.970504760742188 C 288.6957397460938 4.410079956054688 285.447509765625 3 282 3 L 16 3 M 16 0 L 282 0 C 290.8365478515625 0 298 7.484207153320312 298 16.71641540527344 L 298 123.2835845947266 C 298 132.5157928466797 290.8365478515625 140 282 140 L 16 140 C 7.1634521484375 140 0 132.5157928466797 0 123.2835845947266 L 0 16.71641540527344 C 0 7.484207153320312 7.1634521484375 0 16 0 Z" stroke="none" fill="#dadada"/>
+      </g>
+    </g>
+    <g id="组_669" data-name="组 669" transform="translate(396 973) rotate(180)">
+      <g id="组_668" data-name="组 668" clip-path="url(#clip-path-2)">
+        <g id="组_665" data-name="组 665">
+          <g id="组_664" data-name="组 664" clip-path="url(#clip-path-3)">
+            <g id="组_663" data-name="组 663" opacity="0.1" style="mix-blend-mode: multiply;isolation: isolate">
+              <g id="组_662" data-name="组 662">
+                <g id="组_661" data-name="组 661" clip-path="url(#clip-path-3)">
+                  <g id="组_660" data-name="组 660">
+                    <g id="组_659" data-name="组 659" clip-path="url(#clip-path-3)">
+                      <image id="矩形_1409" data-name="矩形 1409" width="74" height="64" xlink:href="data:image/png;base64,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"/>
+                    </g>
+                  </g>
+                </g>
+              </g>
+            </g>
+          </g>
+        </g>
+        <g id="组_667" data-name="组 667">
+          <g id="组_666" data-name="组 666" clip-path="url(#clip-path-6)">
+            <path id="路径_380" data-name="路径 380" d="M0,0H58.28l.44,24.952L.446,19.026Z" transform="matrix(0.722, -0.692, 0.692, 0.722, 5.765, 39.32)" fill="url(#linear-gradient)"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,394 @@
+@font-face {
+  font-display: swap;
+  font-family: "Noto Sans TC";
+  font-weight: 400;
+  font-style: normal;
+  // src: url("../fonts/NotoSansTC-Regular.otf");
+  src: url("../fonts/NotoSansTC-400.woff2") format("woff2");
+}
+
+@font-face {
+  font-display: swap;
+  font-family: "Noto Sans TC";
+  font-weight: 500;
+  font-style: medium;
+  // src: url("../fonts/NotoSansTC-Medium.otf");
+  src: url("../fonts/NotoSansTC-500.woff2") format("woff2");
+}
+
+@font-face {
+  font-display: swap;
+  font-family: "Noto Sans TC";
+  font-weight: 700;
+  font-style: bold;
+  // src: url("../fonts/NotoSansTC-Bold.otf");
+  src: url("../fonts/NotoSansTC-700.woff2") format("woff2");
+}
+
+$fontFamily: "Century Gothic", "Noto Sans TC", sans-serif;
+
+$f24: 1.5rem;
+$f20: 1.25rem;
+$f18: 1.125rem;
+$f16: 1rem;
+$f15: 0.9375rem;
+$f14: 0.875rem;
+$f13: 0.8125rem;
+$f12: 0.75rem;
+$trC: color 0.15s ease-out;
+$trBg: background 0.15s ease-out;
+$trBs: box-shadow 0.15s ease-out;
+$trOp: opacity 0.15s ease-out;
+
+// mixin
+
+@mixin flex($jc: center, $ai: center, $fd: row, $fw: wrap) {
+  display: flex;
+  justify-content: $jc;
+  align-items: $ai;
+  flex-direction: $fd;
+  flex-wrap: $fw;
+}
+
+@mixin rwd1199 {
+  @media screen and (max-width: 1199px) {
+    @content;
+  }
+}
+
+@mixin rwd1023 {
+  @media screen and (max-width: 1023px) {
+    @content;
+  }
+}
+
+@mixin rwd900 {
+  @media screen and (max-width: 900px) {
+    @content;
+  }
+}
+
+@mixin rwd767 {
+  @media screen and (max-width: 767px) {
+    @content;
+  }
+}
+
+@mixin rwd500 {
+  @media screen and (max-width: 500px) {
+    @content;
+  }
+}
+
+// $dark: #212b36;
+// $green: #00ab55;
+// $greenDeep: #007b55;
+// $org: #e86f25;
+// $blue: #287be2;
+// $red: #e82525;
+// $redLight: #df6969;
+// $redLightSec: #d3312e;
+// $yellow: #d79c1e;
+// $yellowDeep: #c08a15;
+
+$white: #fff;
+$grayEEE: #eee;
+$grayDDD: #ddd;
+$darkLight-300: #919eab;
+$darkLight-400: #748492;
+$darkLight: #51606c;
+$dark: #212b36;
+$darkDeep: #161c24;
+
+$gray_200: #fafbfc;
+
+$green: #00ab55;
+$greenDeep: #007b55;
+$greenLight-300: #dcfad6;
+$greenLight-600: #c6f2be;
+
+$yellow: #d79c1e;
+$yellowDeep: #c08a15;
+$yellowLight-300: #faf6d6;
+$yellowLight-600: #f2e6be;
+
+$org2: #ffa039;
+$org: #e86f25;
+$baseModule3: #fdf0e9;
+$baseModule3-300: #fffaf4;
+$baseModule3-600: #fae2d3;
+$baseModule3-800: #ffac82;
+
+$redLight: #df6969;
+$redLightSec: #d3312e;
+$red: #e82525;
+$redLight-300: #fde9e9;
+$redLight-600: #fad3d3;
+$redLight-800: #ff8282;
+
+$blueLight: #4d99f6;
+$blue: #287be2;
+$baseModule5: #d6eefa;
+$baseModule5-600: #bed5f2;
+
+$blue-500: #0766ad;
+$blue-700: #22639f;
+
+$orange-500: #d48218;
+$orange-700: #c57916;
+
+$violet-600: #754668;
+$violet-700: #632a50;
+$violet-800: #372248;
+
+$baseModule6: #ebd6fa;
+$baseModule6-600: #d0bef2;
+
+$danger: $red;
+
+.c_red {
+  color: $red;
+}
+
+.c_green {
+  color: $green;
+}
+
+// mood
+:root {
+  --bg: #{$white};
+  --bgGray: #{rgba($darkDeep, 0.02)};
+  --bgTree: #{$white};
+  --bgOnBg: #{rgba($white, 0.8)};
+  --mainColorGrayEEEToDark400Op20: #{$grayEEE};
+  --mainColorGrayDDDToDeepLight: #{$grayDDD};
+  --mainColorLightToLight: #{$darkLight-400};
+  --mainColorLight: #{$darkLight};
+  --mainColor: #{$dark};
+  --mainColorDeepOp0025ToWhiteOp0025: #{rgba($darkDeep, 0.025)};
+  --mainColorWhiteToDarkDeep: #{$white};
+  --inputDis: #eee;
+  --cardBs: #{rgba($darkDeep, 0.045)};
+
+  --successLight-300: #{$greenLight-300};
+  --successLight-600: #{$greenLight-600};
+  --success: #{$green};
+  --successDeep: #{$greenDeep};
+
+  --errorLight-300: #{$redLight-300};
+  --errorLight-600: #{$redLight-600};
+  --error: #{$red};
+
+  --warnLight-300: #{$yellowLight-300};
+  --warnLight-600: #{$yellowLight-600};
+  --warn: #{$yellow};
+
+  --mainFunction: #{$baseModule3};
+  --mainFunctionDeep: #{$baseModule3-600};
+  --mainFunctionText: #{$org};
+
+  --sideFunction: #{$baseModule5};
+  --sideFunctionDeep: #{$baseModule5-600};
+  --sideFunctionText: #{$blue};
+
+  --backFunction: #{$darkDeep, 0.075};
+  --backFunctionDeep: #{$darkDeep, 0.1};
+  --backFunctionText: #{$dark};
+
+  --pageHover: rgba(0, 0, 0, 0.05);
+}
+
+.canvas {
+  &.dark {
+    --bg: #{$darkDeep};
+    --bgGray: #{rgba($white, 0.025)};
+    --bgTree: #{$dark};
+    --bgOnBg: #{rgba($darkDeep, 0.8)};
+    --mainColorGrayEEEToDark400Op20: #{rgba($darkLight-400, 0.2)};
+    --mainColorGrayDDDToDeepLight: #{$darkLight};
+    --mainColorLightToLight: #{$darkLight-300};
+    --mainColorLight: #{$darkLight-300};
+    --mainColor: #{$white};
+    --mainColorDeepOp0025ToWhiteOp0025: #{rgba($white, 0.025)};
+    --mainColorWhiteToDarkDeep: #{$darkDeep};
+    --inputDis: #{rgba($grayEEE, 0.1)};
+    --cardBs: #{rgba($white, 0.1)};
+
+    --successLight-300: #{rgba($green, 0.16)};
+    --successLight-600: #{rgba($green, 0.16)};
+    --success: #{$green};
+    --successDeep: #{$greenDeep};
+
+    --errorLight-300: #{rgba($red, 0.16)};
+    --errorLight-600: #{rgba($red, 0.32)};
+    --error: #{$redLight-800};
+
+    --warnLight-300: #{rgba($yellow, 0.16)};
+    --warnLight-600: #{rgba($yellow, 0.32)};
+    --warn: #{$yellow};
+
+    --mainFunction: #{rgba($org, 0.16)};
+    --mainFunctionDeep: #{rgba($org, 0.32)};
+    --mainFunctionText: #{$baseModule3-800};
+
+    --sideFunction: #{rgba($blue, 0.16)};
+    --sideFunctionDeep: #{rgba($blue, 0.32)};
+    --sideFunctionText: #{$blueLight};
+
+    --backFunction: #{rgba($grayEEE, 0.16)};
+    --backFunctionDeep: #{rgba($grayEEE, 0.1)};
+    --backFunctionText: #{$grayDDD};
+
+    --pageHover: #212b36;
+  }
+}
+
+// -------
+.pos_r {
+  position: relative;
+}
+
+// -------
+.d-flex {
+  display: flex;
+}
+
+.flex-column {
+  flex-direction: column;
+}
+
+.gap-1rem {
+  gap: 1rem;
+}
+// -------
+
+.w-full {
+  width: 100%;
+}
+
+.w700 {
+  width: 700px;
+}
+
+.w120 {
+  width: 120px;
+}
+
+.minH52 {
+  min-height: 52px;
+}
+
+// -------
+
+.pt-0d75rem {
+  padding-top: 0.75rem;
+}
+
+.pt-1rem {
+  padding-top: 1rem;
+}
+
+.p-1rem {
+  padding: 1rem;
+}
+
+// -------
+.mt-0d5rem {
+  margin-top: 0.5rem;
+}
+
+.mt-1rem {
+  margin-top: 1rem;
+}
+
+.mt-2rem {
+  margin-top: 2rem;
+}
+
+.ml-auto {
+  margin-left: auto;
+}
+
+.ml-0d25rem {
+  margin-left: 0.25rem;
+}
+
+.ml-0d5rem {
+  margin-left: 0.5rem;
+}
+
+.ml-0d75rem {
+  margin-left: 0.75rem;
+}
+
+.ml-1rem {
+  margin-left: 1rem;
+}
+
+.mb-0d25rem {
+  margin-bottom: 0.25rem;
+}
+
+.mb-0d5rem {
+  margin-bottom: 0.5rem;
+}
+
+.mb-0d75rem {
+  margin-bottom: 0.75rem;
+}
+
+.mb-1rem {
+  margin-bottom: 1rem;
+}
+
+.mb-1d5rem {
+  margin-bottom: 1.5rem;
+}
+
+.mb-2rem {
+  margin-bottom: 2rem;
+}
+
+.mb-2d5rem {
+  margin-bottom: 2.5rem;
+}
+
+.mb0 {
+  margin-bottom: 0 !important;
+}
+
+.tc {
+  text-align: center;
+}
+
+// bgc -------
+.bg_white {
+  background-color: #fff;
+}
+
+// font -------
+
+.fw-500 {
+  font-weight: 500;
+}
+
+.fz-d875 {
+  font-size: 0.875rem;
+}
+
+// -------
+.pointer {
+  cursor: pointer;
+}
+
+.selectNull {
+  color: #bbb;
+  font-weight: normal;
+}
+
+.unSelect {
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -o-user-select: none;
+  user-select: none;
+}
